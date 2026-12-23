@@ -8,8 +8,7 @@ import Projects from './pages/Projects';
 function App() {
   return (
     <Router>
-      <Analytics />
-=        <Routes>
+        <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/experience" element={<Experience />} />
           <Route path="/skills" element={<Skills />} />
