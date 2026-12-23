@@ -9,14 +9,12 @@ function App() {
   return (
     <Router>
       <Analytics />
-      <PasswordGate>
-        <Routes>
+=        <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/experience" element={<Experience />} />
           <Route path="/skills" element={<Skills />} />
           <Route path="/projects" element={<Projects />} />
         </Routes>
-      </PasswordGate>
     </Router>
   );
 }
